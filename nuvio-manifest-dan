@@ -1,0 +1,3657 @@
+{
+  "id": "app.xperience.cb5848c0-5a74-4977-91b7-375b1df18bae",
+  "version": "0.1.0",
+  "name": "Xperience",
+  "description": "\"DaN\" — catálogos personalizados de filmes e séries criados com Xperience.",
+  "logo": "https://xperience-app.com/icon-512.png",
+  "types": [
+    "movie",
+    "series",
+    "Para Você",
+    "Gênero",
+    "Ator",
+    "Diretor",
+    "Estúdio",
+    "Tema",
+    "Duração",
+    "Lista",
+    "Streaming",
+    "Explorar",
+    "Busca"
+  ],
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "catalogs": [
+    {
+      "id": "trakt_watched_movies",
+      "type": "Para Você",
+      "name": "👀 Meu Histórico do Trakt (Filmes)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "trakt_watched_series",
+      "type": "Para Você",
+      "name": "👀 Meu Histórico do Trakt (Séries)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "recs_because_movies",
+      "type": "Para Você",
+      "name": "💡 Porque Você Assistiu O Drama",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "recs_because_series",
+      "type": "Para Você",
+      "name": "💡 Porque Você Assistiu The Amazing Digital Circus",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "recs_movies_for_you",
+      "type": "Para Você",
+      "name": "🎯 Recomendados Para Você (Filmes)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "recs_series_for_you",
+      "type": "Para Você",
+      "name": "🎯 Recomendados Para Você (Séries)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "trakt_recommended_movies",
+      "type": "Para Você",
+      "name": "🌟 Recomendações do Trakt (Filmes)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "trakt_recommended_series",
+      "type": "Para Você",
+      "name": "🌟 Recomendações do Trakt (Séries)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "top_rated_movies",
+      "type": "Para Você",
+      "name": "🏆 Mais Bem Avaliados (Filmes)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "top_rated_series",
+      "type": "Para Você",
+      "name": "🏆 Mais Bem Avaliados (Séries)",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "now_playing_movies",
+      "type": "Para Você",
+      "name": "🍿 Em Cartaz nos Cinemas",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "genre_action_movies",
+      "type": "Gênero",
+      "name": "💥 Ação (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_action_series",
+      "type": "Gênero",
+      "name": "💥 Ação (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_adventure_movies",
+      "type": "Gênero",
+      "name": "🗺️ Aventura (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_adventure_series",
+      "type": "Gênero",
+      "name": "🗺️ Aventura (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_animation_movies",
+      "type": "Gênero",
+      "name": "🎨 Animação (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_animation_series",
+      "type": "Gênero",
+      "name": "🎨 Animação (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_anime_movies",
+      "type": "Gênero",
+      "name": "🌸 Anime (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_anime_series",
+      "type": "Gênero",
+      "name": "🌸 Anime (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_movies",
+      "type": "Gênero",
+      "name": "😂 Comédia (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_series",
+      "type": "Gênero",
+      "name": "😂 Comédia (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_movies",
+      "type": "Gênero",
+      "name": "🕵️ Crime e Policial (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_series",
+      "type": "Gênero",
+      "name": "🕵️ Crime e Policial (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_documentary_movies",
+      "type": "Gênero",
+      "name": "🎞️ Documentários (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_documentary_series",
+      "type": "Gênero",
+      "name": "🎞️ Documentários (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_movies",
+      "type": "Gênero",
+      "name": "🎭 Drama (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_series",
+      "type": "Gênero",
+      "name": "🎭 Drama (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_family_movies",
+      "type": "Gênero",
+      "name": "👨‍👩‍👧‍👦 Família (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_family_series",
+      "type": "Gênero",
+      "name": "👨‍👩‍👧‍👦 Família (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_fantasy_movies",
+      "type": "Gênero",
+      "name": "🧙‍♂️ Fantasia (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_fantasy_series",
+      "type": "Gênero",
+      "name": "🧙‍♂️ Fantasia (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_noir_movies",
+      "type": "Gênero",
+      "name": "🕵️‍♂️ Film Noir",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_foundfootage_movies",
+      "type": "Gênero",
+      "name": "📹 Found Footage (Câmera na Mão)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_history_movies",
+      "type": "Gênero",
+      "name": "📜 História (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_horror_movies",
+      "type": "Gênero",
+      "name": "👻 Terror (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_horror_series",
+      "type": "Gênero",
+      "name": "👻 Terror (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_action_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Ação (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_action_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Ação (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_adventure_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Aventura (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_adventure_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Aventura (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_animation_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Animação (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_animation_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Animação (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Comédia (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Comédia (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Crime (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Crime (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_documentary_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Documentários (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_documentary_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Documentários (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Drama (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Drama (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_family_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos para Família (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_family_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos para Família (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_fantasy_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Fantasia (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_fantasy_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Fantasia (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_history_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de História (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_horror_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Terror (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_horror_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Terror (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_mystery_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Mistério (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_mystery_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Mistério (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romance_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Romance (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romance_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Romance (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romantic_comedy_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Comédia Romântica (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_scifi_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Ficção Científica (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_scifi_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Ficção Científica (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_thriller_latest_movies",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Suspense (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_thriller_latest_series",
+      "type": "Gênero",
+      "name": "🆕 Lançamentos de Suspense (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_limited_series",
+      "type": "Gênero",
+      "name": "📺 Minisséries e Antologias",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_mystery_movies",
+      "type": "Gênero",
+      "name": "🔍 Mistério (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_mystery_series",
+      "type": "Gênero",
+      "name": "🔍 Mistério (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_action_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Ação (MDB)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Comédia (MDB - Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_series_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Comédia (MDB - Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Crime (MDB - Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_series_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Crime (MDB - Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_documentary_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Documentários (MDB)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Drama (MDB - Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_scifi_movies",
+      "type": "Gênero",
+      "name": "🚀 Ficção Científica (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_scifi_series",
+      "type": "Gênero",
+      "name": "🚀 Ficção Científica (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_spy_movies",
+      "type": "Gênero",
+      "name": "🕵️‍♂️ Espionagem (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_spy_series",
+      "type": "Gênero",
+      "name": "🕵️‍♂️ Espionagem (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_thriller_movies",
+      "type": "Gênero",
+      "name": "😱 Suspense (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_thriller_series",
+      "type": "Gênero",
+      "name": "😱 Suspense (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romance_series",
+      "type": "Gênero",
+      "name": "❤️ Romance (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romantic_comedy_movies",
+      "type": "Gênero",
+      "name": "💘 Comédia Romântica (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romance_movies",
+      "type": "Gênero",
+      "name": "❤️ Romance (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romantic_comedy_series",
+      "type": "Gênero",
+      "name": "💘 Comédia Romântica (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_series_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Drama (MDB - Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_family_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Família (MDB)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_horror_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Terror (MDB - Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_horror_series_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Terror (MDB - Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_mystery_movies_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Mistério (MDB)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_action_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Ação (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_action_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Ação (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_adventure_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Aventura (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_adventure_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Aventura (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_animation_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Animação (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_animation_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Animação (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_bollywood_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Bollywood (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_bollywood_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Bollywood (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Comédia (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_comedy_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Comédia (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Crime (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_crime_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Crime (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_documentary_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores Documentários (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_documentary_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores Documentários (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Drama (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_drama_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Drama (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_family_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores para Família (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_family_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores para Família (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_fantasy_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Fantasia (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_fantasy_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Fantasia (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_history_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de História (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_horror_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Terror (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_mystery_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Mistério (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_mystery_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Mistério (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romance_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Romance (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romance_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Romance (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_romantic_comedy_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores Comédias Românticas (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_scifi_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Ficção Científica (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_scifi_toprated_series",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Ficção Científica (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_thriller_toprated_movies",
+      "type": "Gênero",
+      "name": "🌟 Melhores de Suspense (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_scifi_series_mdb",
+      "type": "Gênero",
+      "name": "⭐ Top Ficção Científica (MDB - Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_war_movies",
+      "type": "Gênero",
+      "name": "⚔️ Guerra (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_war_series",
+      "type": "Gênero",
+      "name": "⚔️ Guerra (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_westerns_movies",
+      "type": "Gênero",
+      "name": "🤠 Faroeste (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "genre_westerns_series",
+      "type": "Gênero",
+      "name": "🤠 Faroeste (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_rotten_tomatoes_movies",
+      "type": "Tema",
+      "name": "🍅 100% no Rotten Tomatoes",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_animated_christmas",
+      "type": "Tema",
+      "name": "🎄 Animações de Natal",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_apocalypse",
+      "type": "Tema",
+      "name": "☄️ Apocalipse e Fim do Mundo",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_based_on_true_story",
+      "type": "Tema",
+      "name": "📖 Baseados em Fatos Reais",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_fantasy",
+      "type": "Tema",
+      "name": "🐉 Melhores de Fantasia",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_christmas_movies",
+      "type": "Tema",
+      "name": "🎅 Filmes de Natal",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_christmas_tv_movies",
+      "type": "Tema",
+      "name": "📺 Filmes de Natal para TV",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_halloween_kids",
+      "type": "Tema",
+      "name": "🎃 Halloween para Crianças",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_heists",
+      "type": "Tema",
+      "name": "💰 Grandes Assaltos",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_hidden_gems",
+      "type": "Tema",
+      "name": "💎 Joias Escondidas",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_history_war_movies",
+      "type": "Tema",
+      "name": "🛡️ História e Guerra",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_horror_classics_movies",
+      "type": "Tema",
+      "name": "🧛 Clássicos do Terror",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_magic",
+      "type": "Tema",
+      "name": "✨ Magia e Misticismo",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_martial_arts",
+      "type": "Tema",
+      "name": "🥋 Artes Marciais",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_mindfuck",
+      "type": "Tema",
+      "name": "🤯 Aluga a Mente (Mindfuck)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_modern_horror_movies",
+      "type": "Tema",
+      "name": "🔪 Terror Moderno Imperdível",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_nature_series",
+      "type": "Tema",
+      "name": "🌿 Natureza e Vida Selvagem",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_nostalgic_80s_90s",
+      "type": "Tema",
+      "name": "🕹️ Nostalgia Anos 80 e 90",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_outer_space_movies",
+      "type": "Tema",
+      "name": "🌌 Espaço Sideral",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_plot_twists",
+      "type": "Tema",
+      "name": "🔄 Reviravoltas Chocantes (Plot Twists)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_quick_watches",
+      "type": "Duração",
+      "name": "⚡ Filmes Rápidos (Menos de 90min)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_epics",
+      "type": "Duração",
+      "name": "🏛️ Épicos (150min+)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_revenge",
+      "type": "Tema",
+      "name": "🔥 Vingança",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_satire",
+      "type": "Tema",
+      "name": "🃏 Sátira",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_serial_killer",
+      "type": "Tema",
+      "name": "🔪 Serial Killers",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_superhero",
+      "type": "Tema",
+      "name": "🦸‍♂️ Super-heróis",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_thanksgiving",
+      "type": "Tema",
+      "name": "🦃 Ação de Graças",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_time_loop",
+      "type": "Tema",
+      "name": "🔁 Loop Temporal",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_time_travel",
+      "type": "Tema",
+      "name": "⏳ Viagem no Tempo",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_treasure_hunt",
+      "type": "Tema",
+      "name": "🗺️ Caça ao Tesouro",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_true_crime_movies",
+      "type": "Tema",
+      "name": "🚨 Documentários True Crime",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_hidden_gems_tmdb_movies",
+      "type": "Tema",
+      "name": "💎 Joias Subestimadas (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_hidden_gems_tmdb_series",
+      "type": "Tema",
+      "name": "💎 Joias Subestimadas (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_vampire",
+      "type": "Tema",
+      "name": "🧛‍♂️ Vampiros",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_whodunnit",
+      "type": "Tema",
+      "name": "🔎 Quem Matou? (Whodunnit)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "themed_zombies",
+      "type": "Tema",
+      "name": "🧟 Zumbis",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "awards_criterion",
+      "type": "Lista",
+      "name": "🎖️ Coleção Criterion",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "awards_imdb_top250_movies",
+      "type": "Lista",
+      "name": "⭐ Top 250 IMDb (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "awards_imdb_top250_series",
+      "type": "Lista",
+      "name": "⭐ Top 250 IMDb (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "awards_rolling_stone_tv",
+      "type": "Lista",
+      "name": "🎸 Top 100 TV Rolling Stone",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_20th_century_movies",
+      "type": "Estúdio",
+      "name": "🏰 20th Century Studios (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_20th_century_series",
+      "type": "Estúdio",
+      "name": "🏰 20th Century Studios (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_a24_movies",
+      "type": "Estúdio",
+      "name": "🎬 A24 (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_a24_series",
+      "type": "Estúdio",
+      "name": "🎬 A24 (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_blumhouse_movies",
+      "type": "Estúdio",
+      "name": "👻 Blumhouse (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_blumhouse_series",
+      "type": "Estúdio",
+      "name": "👻 Blumhouse (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_dreamworks_movies",
+      "type": "Estúdio",
+      "name": "🌙 DreamWorks (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_dreamworks_series",
+      "type": "Estúdio",
+      "name": "🌙 DreamWorks (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_illumination_movies",
+      "type": "Estúdio",
+      "name": "💡 Illumination",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_20th_century_latest_movies",
+      "type": "Estúdio",
+      "name": "🆕 Lançamentos 20th Century",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_paramount_latest_movies",
+      "type": "Estúdio",
+      "name": "🆕 Lançamentos Paramount Pictures",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_lionsgate_movies",
+      "type": "Estúdio",
+      "name": "🦁 Lionsgate (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_lionsgate_series",
+      "type": "Estúdio",
+      "name": "🦁 Lionsgate (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_lucasfilm_movies",
+      "type": "Estúdio",
+      "name": "🚀 Lucasfilm (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_lucasfilm_series",
+      "type": "Estúdio",
+      "name": "🚀 Lucasfilm (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_paramount_movies",
+      "type": "Estúdio",
+      "name": "🏔️ Paramount Pictures (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_paramount_series",
+      "type": "Estúdio",
+      "name": "🏔️ Paramount Pictures (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_pixar_movies",
+      "type": "Estúdio",
+      "name": "🪔 Pixar (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_pixar_series",
+      "type": "Estúdio",
+      "name": "🪔 Pixar (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_pixar_collection_movies",
+      "type": "Estúdio",
+      "name": "✨ Coleção Pixar",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_sony_movies",
+      "type": "Estúdio",
+      "name": "🏢 Sony Pictures (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_sony_series",
+      "type": "Estúdio",
+      "name": "🏢 Sony Pictures (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_universal_movies",
+      "type": "Estúdio",
+      "name": "🌍 Universal Pictures (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_universal_series",
+      "type": "Estúdio",
+      "name": "🌍 Universal Pictures (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_warner_movies",
+      "type": "Estúdio",
+      "name": "🛡️ Warner Bros. (Filmes)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_warner_series",
+      "type": "Estúdio",
+      "name": "🛡️ Warner Bros. (Séries)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "director_tarantino_movies",
+      "type": "Diretor",
+      "name": "🎬 Quentin Tarantino",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_nolan_movies",
+      "type": "Diretor",
+      "name": "🎬 Christopher Nolan",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_spielberg_movies",
+      "type": "Diretor",
+      "name": "🎬 Steven Spielberg",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_scorsese_movies",
+      "type": "Diretor",
+      "name": "🎬 Martin Scorsese",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_fincher_movies",
+      "type": "Diretor",
+      "name": "🎬 David Fincher",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_villeneuve_movies",
+      "type": "Diretor",
+      "name": "🎬 Denis Villeneuve",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_kubrick_movies",
+      "type": "Diretor",
+      "name": "🎬 Stanley Kubrick",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_hitchcock_movies",
+      "type": "Diretor",
+      "name": "🎬 Alfred Hitchcock",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_anderson_movies",
+      "type": "Diretor",
+      "name": "🎬 Wes Anderson",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_burton_movies",
+      "type": "Diretor",
+      "name": "🎬 Tim Burton",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_hughes_movies",
+      "type": "Diretor",
+      "name": "🎬 John Hughes",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_pt_anderson_movies",
+      "type": "Diretor",
+      "name": "🎬 Paul Thomas Anderson",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_lynch_movies",
+      "type": "Diretor",
+      "name": "🎬 David Lynch",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_coen_movies",
+      "type": "Diretor",
+      "name": "🎬 Irmãos Coen",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_bong_movies",
+      "type": "Diretor",
+      "name": "🎬 Bong Joon-ho",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_cuaron_movies",
+      "type": "Diretor",
+      "name": "🎬 Alfonso Cuarón",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_ridley_scott_movies",
+      "type": "Diretor",
+      "name": "🎬 Ridley Scott",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_cameron_movies",
+      "type": "Diretor",
+      "name": "🎬 James Cameron",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_peter_jackson_movies",
+      "type": "Diretor",
+      "name": "🎬 Peter Jackson",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_del_toro_movies",
+      "type": "Diretor",
+      "name": "🎬 Guillermo del Toro",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_coppola_movies",
+      "type": "Diretor",
+      "name": "🎬 Francis Ford Coppola",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_spike_lee_movies",
+      "type": "Diretor",
+      "name": "🎬 Spike Lee",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_de_palma_movies",
+      "type": "Diretor",
+      "name": "🎬 Brian De Palma",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_carpenter_movies",
+      "type": "Diretor",
+      "name": "🎬 John Carpenter",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "director_gerwig_movies",
+      "type": "Diretor",
+      "name": "🎬 Greta Gerwig",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_hanks_movies",
+      "type": "Ator",
+      "name": "🌟 Tom Hanks",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_dicaprio_movies",
+      "type": "Ator",
+      "name": "🌟 Leonardo DiCaprio",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_denzel_movies",
+      "type": "Ator",
+      "name": "🌟 Denzel Washington",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_pitt_movies",
+      "type": "Ator",
+      "name": "🌟 Brad Pitt",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_cruise_movies",
+      "type": "Ator",
+      "name": "🌟 Tom Cruise",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_deniro_movies",
+      "type": "Ator",
+      "name": "🌟 Robert De Niro",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_sandler_movies",
+      "type": "Ator",
+      "name": "🌟 Adam Sandler",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jolie_movies",
+      "type": "Ator",
+      "name": "🌟 Angelina Jolie",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_bale_movies",
+      "type": "Ator",
+      "name": "🌟 Christian Bale",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_eastwood_movies",
+      "type": "Ator",
+      "name": "🌟 Clint Eastwood",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_carrey_movies",
+      "type": "Ator",
+      "name": "🌟 Jim Carrey",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_depp_movies",
+      "type": "Ator",
+      "name": "🌟 Johnny Depp",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_robbie_movies",
+      "type": "Ator",
+      "name": "🌟 Margot Robbie",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_damon_movies",
+      "type": "Ator",
+      "name": "🌟 Matt Damon",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_freeman_movies",
+      "type": "Ator",
+      "name": "🌟 Morgan Freeman",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_rdj_movies",
+      "type": "Ator",
+      "name": "🌟 Robert Downey Jr.",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_gosling_movies",
+      "type": "Ator",
+      "name": "🌟 Ryan Gosling",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_reynolds_movies",
+      "type": "Ator",
+      "name": "🌟 Ryan Reynolds",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_rogen_movies",
+      "type": "Ator",
+      "name": "🌟 Seth Rogen",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_ferrell_movies",
+      "type": "Ator",
+      "name": "🌟 Will Ferrell",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_smith_movies",
+      "type": "Ator",
+      "name": "🌟 Will Smith",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_pascal_movies",
+      "type": "Ator",
+      "name": "🌟 Pedro Pascal",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_pugh_movies",
+      "type": "Ator",
+      "name": "🌟 Florence Pugh",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_chalamet_movies",
+      "type": "Ator",
+      "name": "🌟 Timothée Chalamet",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_zendaya_movies",
+      "type": "Ator",
+      "name": "🌟 Zendaya",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_ana_de_armas_movies",
+      "type": "Ator",
+      "name": "🌟 Ana de Armas",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_anne_hathaway_movies",
+      "type": "Ator",
+      "name": "🌟 Anne Hathaway",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_anya_taylor_joy_movies",
+      "type": "Ator",
+      "name": "🌟 Anya Taylor-Joy",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_arnold_schwarzenegger_movies",
+      "type": "Ator",
+      "name": "🌟 Arnold Schwarzenegger",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_austin_butler_movies",
+      "type": "Ator",
+      "name": "🌟 Austin Butler",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_barry_keoghan_movies",
+      "type": "Ator",
+      "name": "🌟 Barry Keoghan",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_ben_stiller_movies",
+      "type": "Ator",
+      "name": "🌟 Ben Stiller",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_benedict_cumberbatch_movies",
+      "type": "Ator",
+      "name": "🌟 Benedict Cumberbatch",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_bill_murray_movies",
+      "type": "Ator",
+      "name": "🌟 Bill Murray",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_channing_tatum_movies",
+      "type": "Ator",
+      "name": "🌟 Channing Tatum",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_chris_pratt_movies",
+      "type": "Ator",
+      "name": "🌟 Chris Pratt",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_chuck_norris_movies",
+      "type": "Ator",
+      "name": "🌟 Chuck Norris",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_cillian_murphy_movies",
+      "type": "Ator",
+      "name": "🌟 Cillian Murphy",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_daniel_craig_movies",
+      "type": "Ator",
+      "name": "🌟 Daniel Craig",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_daniel_kaluuya_movies",
+      "type": "Ator",
+      "name": "🌟 Daniel Kaluuya",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_daniel_radcliffe_movies",
+      "type": "Ator",
+      "name": "🌟 Daniel Radcliffe",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_dev_patel_movies",
+      "type": "Ator",
+      "name": "🌟 Dev Patel",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_dwayne_johnson_movies",
+      "type": "Ator",
+      "name": "🌟 Dwayne Johnson",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_emily_blunt_movies",
+      "type": "Ator",
+      "name": "🌟 Emily Blunt",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_emma_stone_movies",
+      "type": "Ator",
+      "name": "🌟 Emma Stone",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_george_clooney_movies",
+      "type": "Ator",
+      "name": "🌟 George Clooney",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_glen_powell_movies",
+      "type": "Ator",
+      "name": "🌟 Glen Powell",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_halle_berry_movies",
+      "type": "Ator",
+      "name": "🌟 Halle Berry",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_harrison_ford_movies",
+      "type": "Ator",
+      "name": "🌟 Harrison Ford",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_hugh_jackman_movies",
+      "type": "Ator",
+      "name": "🌟 Hugh Jackman",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_idris_elba_movies",
+      "type": "Ator",
+      "name": "🌟 Idris Elba",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jack_black_movies",
+      "type": "Ator",
+      "name": "🌟 Jack Black",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jackie_chan_movies",
+      "type": "Ator",
+      "name": "🌟 Jackie Chan",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jake_gyllenhaal_movies",
+      "type": "Ator",
+      "name": "🌟 Jake Gyllenhaal",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jamie_foxx_movies",
+      "type": "Ator",
+      "name": "🌟 Jamie Foxx",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jason_statham_movies",
+      "type": "Ator",
+      "name": "🌟 Jason Statham",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jeffrey_wright_movies",
+      "type": "Ator",
+      "name": "🌟 Jeffrey Wright",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jenna_ortega_movies",
+      "type": "Ator",
+      "name": "🌟 Jenna Ortega",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jennifer_aniston_movies",
+      "type": "Ator",
+      "name": "🌟 Jennifer Aniston",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jennifer_lawrence_movies",
+      "type": "Ator",
+      "name": "🌟 Jennifer Lawrence",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jeremy_allen_white_movies",
+      "type": "Ator",
+      "name": "🌟 Jeremy Allen White",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_john_david_washington_movies",
+      "type": "Ator",
+      "name": "🌟 John David Washington",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_jonah_hill_movies",
+      "type": "Ator",
+      "name": "🌟 Jonah Hill",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_julia_roberts_movies",
+      "type": "Ator",
+      "name": "🌟 Julia Roberts",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_katherine_heigl_movies",
+      "type": "Ator",
+      "name": "🌟 Katherine Heigl",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_keanu_reeves_movies",
+      "type": "Ator",
+      "name": "🌟 Keanu Reeves",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_lily_collins_movies",
+      "type": "Ator",
+      "name": "🌟 Lily Collins",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_mahershala_ali_movies",
+      "type": "Ator",
+      "name": "🌟 Mahershala Ali",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_matthew_mcconaughey_movies",
+      "type": "Ator",
+      "name": "🌟 Matthew McConaughey",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_melissa_mccarthy_movies",
+      "type": "Ator",
+      "name": "🌟 Melissa McCarthy",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_meryl_streep_movies",
+      "type": "Ator",
+      "name": "🌟 Meryl Streep",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_michael_b_jordan_movies",
+      "type": "Ator",
+      "name": "🌟 Michael B. Jordan",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_michael_herbig_movies",
+      "type": "Ator",
+      "name": "🌟 Michael Herbig",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_michelle_yeoh_movies",
+      "type": "Ator",
+      "name": "🌟 Michelle Yeoh",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_mila_kunis_movies",
+      "type": "Ator",
+      "name": "🌟 Mila Kunis",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_millie_bobby_brown_movies",
+      "type": "Ator",
+      "name": "🌟 Millie Bobby Brown",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_natalie_portman_movies",
+      "type": "Ator",
+      "name": "🌟 Natalie Portman",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_nicolas_cage_movies",
+      "type": "Ator",
+      "name": "🌟 Nicolas Cage",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_nicole_kidman_movies",
+      "type": "Ator",
+      "name": "🌟 Nicole Kidman",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_oscar_isaac_movies",
+      "type": "Ator",
+      "name": "🌟 Oscar Isaac",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_owen_wilson_movies",
+      "type": "Ator",
+      "name": "🌟 Owen Wilson",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_paul_mescal_movies",
+      "type": "Ator",
+      "name": "🌟 Paul Mescal",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_paul_rudd_movies",
+      "type": "Ator",
+      "name": "🌟 Paul Rudd",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_penelope_cruz_movies",
+      "type": "Ator",
+      "name": "🌟 Penélope Cruz",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_reese_witherspoon_movies",
+      "type": "Ator",
+      "name": "🌟 Reese Witherspoon",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_robin_williams_movies",
+      "type": "Ator",
+      "name": "🌟 Robin Williams",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_sadie_sink_movies",
+      "type": "Ator",
+      "name": "🌟 Sadie Sink",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_salma_hayek_pinault_movies",
+      "type": "Ator",
+      "name": "🌟 Salma Hayek Pinault",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_samuel_l_jackson_movies",
+      "type": "Ator",
+      "name": "🌟 Samuel L. Jackson",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_sandra_bullock_movies",
+      "type": "Ator",
+      "name": "🌟 Sandra Bullock",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_steve_carell_movies",
+      "type": "Ator",
+      "name": "🌟 Steve Carell",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_sydney_sweeney_movies",
+      "type": "Ator",
+      "name": "🌟 Sydney Sweeney",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_sylvester_stallone_movies",
+      "type": "Ator",
+      "name": "🌟 Sylvester Stallone",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_tom_hardy_movies",
+      "type": "Ator",
+      "name": "🌟 Tom Hardy",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_tom_holland_movies",
+      "type": "Ator",
+      "name": "🌟 Tom Holland",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_vin_diesel_movies",
+      "type": "Ator",
+      "name": "🌟 Vin Diesel",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "actor_zoe_saldana_movies",
+      "type": "Ator",
+      "name": "🌟 Zoe Saldana",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "runtime_short_movies",
+      "type": "Duração",
+      "name": "⏱️ Curtos (Menos de 90 min)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "runtime_standard_movies",
+      "type": "Duração",
+      "name": "⏱️ Padrão (90 a 120 min)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "runtime_long_movies",
+      "type": "Duração",
+      "name": "⏱️ Longos (2 a 2,5 hrs)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "runtime_epic_movies",
+      "type": "Duração",
+      "name": "⏱️ Épicos (Mais de 150 min)",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "letterboxd_1001_movies",
+      "type": "Lista",
+      "name": "📚 1001 Filmes Para Ver Antes de Morrer",
+      "extra": [{ "name": "skip", "isRequired": false }],
+      "extraSupported": ["skip"]
+    },
+    {
+      "id": "themed_feature_docs",
+      "type": "Tema",
+      "name": "🎞️ Documentários em Longa-metragem",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "studio_new_line_movies",
+      "type": "Estúdio",
+      "name": "📽️ New Line Cinema",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "streaming_mgm_movies",
+      "type": "Streaming",
+      "name": "📺 MGM+",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": ["Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"]
+    },
+    {
+      "id": "discover_all_movies",
+      "type": "Explorar",
+      "name": "🧭 Filmes (Explorar)",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": ["None", "Action", "Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Fantasy", "History", "Horror", "Music", "Mystery", "Romance", "Science Fiction", "TV Movie", "Thriller", "War", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"],
+      "extraRequired": ["genre"]
+    },
+    {
+      "id": "discover_all_series",
+      "type": "Explorar",
+      "name": "🧭 Séries (Explorar)",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": ["None", "Action & Adventure", "Animation", "Comedy", "Crime", "Documentary", "Drama", "Family", "Kids", "Mystery", "News", "Reality", "Sci-Fi & Fantasy", "Soap", "Talk", "War & Politics", "Western"]
+        },
+        { "name": "skip", "isRequired": false }
+      ],
+      "extraSupported": ["genre", "skip"],
+      "extraRequired": ["genre"]
+    },
+    {
+      "id": "xperience.search",
+      "type": "Busca",
+      "name": "🔍 Resultados (Filmes)",
+      "showInHome": false,
+      "extra": [{ "name": "search", "isRequired": true }],
+      "extraSupported": ["search"],
+      "extraRequired": ["search"]
+    },
+    {
+      "id": "xperience.search",
+      "type": "Busca",
+      "name": "🔍 Resultados (Séries)",
+      "showInHome": false,
+      "extra": [{ "name": "search", "isRequired": true }],
+      "extraSupported": ["search"],
+      "extraRequired": ["search"]
+    }
+  ],
+  "idPrefixes": [
+    "tt",
+    "tmdb:",
+    "tvdb:"
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "configurationRequired": false
+  }
+}
